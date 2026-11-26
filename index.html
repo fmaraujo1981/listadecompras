@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0A2540">
+  <title>Lista Fácil PWA</title>
+  <!-- Vínculo obrigatório com o Manifesto PWA -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>🛒 Lista Fácil</h1>
+    <span id="status-rede" class="badge online">Online</span>
+  </header>
+
+  <main class="container">
+    <!-- Formulário de Entrada -->
+    <form id="form-item" class="input-group">
+      <input type="text" id="input-nome" placeholder="Ex: Arroz, Café, Leite..." required aria-label="Nome do produto">
+      <input type="number" id="input-qtd" value="1" min="1" max="99" aria-label="Quantidade">
+      <button type="submit" class="btn-add" aria-label="Adicionar item">+</button>
+    </form>
+
+    <!-- Painel de Resumo -->
+    <div class="resumo-bar">
+      <span id="contador-total">Total: 0 itens</span>
+      <button id="btn-limpar" class="btn-clear">Limpar Comprados</button>
+    </div>
+
+    <!-- Lista Dinâmica Renderizada pelo JS -->
+    <ul id="lista-ui" class="lista-compras"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

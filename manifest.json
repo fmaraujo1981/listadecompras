@@ -1,0 +1,15 @@
+{
+  "name": "Lista Fácil - PWA Compras",
+  "short_name": "ListaFácil",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F6F9",
+  "theme_color": "#0A2540",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3081/3081840.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
